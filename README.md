@@ -10,6 +10,6 @@
 
 5. Health Care - Clinical EMR & Healthcare Assistance  ---------  https://symptomcare-ai.ai.studio/
 
-6. AI Awareness Hub - Learn, Explore, Empower  ---------  https://student-ai-tools-ran-rodt.bolt.host/
+6. AI Awareness Hub   ---------  https://student-ai-tools-ran-rodt.bolt.host/
 
-7. Herwellness-15k955.app.builtwithrocket.new  ---------  https://herwellness-15k955.app.builtwithrocket.new/
+7. Herwellness  ---------  https://herwellness-15k955.app.builtwithrocket.new/
