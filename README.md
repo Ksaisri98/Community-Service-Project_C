@@ -13,3 +13,5 @@
 6. AI Awareness Hub   ---------  https://student-ai-tools-ran-rodt.bolt.host/
 
 7. Herwellness  ---------  https://herwellness-15k955.app.builtwithrocket.new/
+
+8. Student-mental-wellness  ---------  https://v0-student-mental-illness.vercel.app/
